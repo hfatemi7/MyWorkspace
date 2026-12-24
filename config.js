@@ -1,0 +1,1 @@
+window.WORKSPACE_CONFIG = { url: "", key: "" };
