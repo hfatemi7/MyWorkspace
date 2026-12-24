@@ -1,1 +1,1 @@
-window.WORKSPACE_CONFIG = { url: "", key: "" };
+window.WORKSPACE_CONFIG = { url: "https://upnbghylxsmhltrhxl io.supabase.co".replace(" ", ""), key: "sb_publishable_Zs91-P2bnfrB-RYA0McmZg_88QJZv2H" };
